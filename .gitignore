@@ -1,0 +1,31 @@
+# Archivos temporales del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+*~
+~$*
+*.swp
+
+# Temporales y respaldos automáticos de Cisco Packet Tracer
+*.pkt.bak
+*.pkt~
+*.pkt.tmp
+*.pkt.autosave
+*.pka.bak
+*.pka~
+*.pka.tmp
+*.pka.autosave
+*.bk
+*.dmp
+*.old
+*-Copy.pkt
+*-Copy.pka
+!topology.pkt
+
+# Editores e IDE
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-*
