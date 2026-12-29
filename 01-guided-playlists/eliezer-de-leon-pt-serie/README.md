@@ -4,6 +4,8 @@ Solucionarios y documentación propia de la playlist **«CISCO PACKET TRACER (LA
 
 > Material de estudio elaborado de forma independiente. Los ejercicios originales pertenecen a su autor.
 
+<img width="3813" height="2100" alt="Diseño sin título (2)" src="https://github.com/user-attachments/assets/398eff73-c025-40b4-9bbd-de4594a16676" />
+
 ## Estado
 
 | Campo | Valor |
