@@ -16,8 +16,12 @@ Solucionarios y documentación propia de la playlist **«CISCO PACKET TRACER (LA
 
 | # | Video / Tema | Carpeta del lab | Estado |
 | :---: | :--- | :--- | :--- |
-| 01 | _Pendiente de documentar_ | — | ⏳ Planificado |
-| … | _Serie de 20 videos_ | — | ⏳ Planificado |
+| 03 | Topología Básica LAN con Switch 2950 | [`03-topologia-basica-switch-2950/`](./03-topologia-basica-switch-2950/) | ✅ Completado |
+| 05 | Configuración de Redes LAN y Puertas de Enlace | [`05-configuracion-lan-y-puertas-de-enlace/`](./05-configuracion-lan-y-puertas-de-enlace/) | 🟡 Base lista |
+| 06 | Configuración de Enlaces Seriales y Enrutamiento Estático | [`06-enlaces-seriales-y-enrutamiento-estatico/`](./06-enlaces-seriales-y-enrutamiento-estatico/) | ✅ Completado |
+| 07 | Implementación de Redundancia y Enrutamiento Dinámico | [`07-redundancia-y-enrutamiento-dinamico/`](./07-redundancia-y-enrutamiento-dinamico/) | 🟡 En documentación |
+
+> La numeración corresponde al orden de la serie. Los episodios no listados aún no cuentan con laboratorio documentado; la serie completa consta de 20 videos.
 
 ## Estructura estándar
 
