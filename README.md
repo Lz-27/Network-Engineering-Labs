@@ -9,6 +9,8 @@
 
 Repositorio central de laboratorios prácticos, casos de estudio empresariales y guías paso a paso en **Cisco Packet Tracer**. Este proyecto nace bajo la filosofía de *aprender en público* (*Learn in Public*) para documentar mi progreso en ingeniería de redes, servir como solucionario educativo de referencia y construir una base sólida rumbo a la certificación **CCNA**.
 
+<img width="1126" height="702" alt="cisco-packet-tracer-download-free-windows1" src="https://github.com/user-attachments/assets/3a129aef-909e-442f-bfb5-56267ef348ca" />
+
 > A futuro, este repositorio se acompañará de un **blog técnico** con los fundamentos teóricos enlazados directamente a cada laboratorio práctico.
 
 ---
